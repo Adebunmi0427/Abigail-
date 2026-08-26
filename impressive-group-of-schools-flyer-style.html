@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IMPRESSIVE GROUP OF SCHOOLS | Knowledge, Care, Character & Excellence</title>
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* CSS Variables based on flyers */
+    :root {
+      --primary-blue: #0A3D62;
+      --accent-blue: #0076CE;
+      --bright-red: #D63031;
+      --gold-yellow: #F1C40F;
+      --dark-navy: #061B2E;
+      --light-bg: #F4F7FA;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: var(--light-bg);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--dark-navy);
+      color: var(--white);
+      padding: 8px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .top-bar .info span {
+      margin-right: 15px;
+    }
+
+    .top-bar a {
+      color: var(--gold-yellow);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Header & Navigation */
+    header {
+      background: var(--white);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 5%;
+    }
+
+    .logo-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-badge {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      border: 3px solid var(--accent-blue);
+      background: var(--primary-blue);
+      color: var(--gold-yellow);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      font-size: 1.2rem;
+    }
+
+    .logo-text h1 {
+      font-size: 1.3rem;
+      color: var(--primary-blue);
+      font-weight: 800;
+      line-height: 1.1;
+    }
+
+    .logo-text p {
+      font-size: 0.75rem;
+      color: var(--bright-red);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--dark-navy);
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--accent-blue);
+    }
+
+    .btn-apply {
+      background: var(--bright-red);
+      color: var(--white) !important;
+      padding: 8px 18px;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    .btn-apply:hover {
+      background: #b22222;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+      color: var(--white);
+      padding: 60px 5%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .hero-content {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .badge-hero {
+      background: var(--gold-yellow);
+      color: var(--dark-navy);
+      padding: 5px 12px;
+      border-radius: 15px;
+      font-weight: bold;
+      font-size: 0.85rem;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 15px;
+    }
+
+    .btn-primary {
+      background: var(--gold-yellow);
+      color: var(--dark-navy);
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid var(--white);
+      color: var(--white);
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      padding: 25px;
+      border-radius: 12px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      max-width: 380px;
+      text-align: center;
+    }
+
+    /* Programs Section */
+    .section-title {
+      text-align: center;
+      margin: 50px 0 30px;
+    }
+
+    .section-title h2 {
+      color: var(--primary-blue);
+      font-size: 2rem;
+    }
+
+    .section-title p {
+      color: #666;
+    }
+
+    .cards-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+      padding: 0 5%;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+      border-top: 4px solid var(--accent-blue);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card-body {
+      padding: 20px;
+    }
+
+    .card-body h3 {
+      color: var(--primary-blue);
+      margin-bottom: 10px;
+    }
+
+    /* About Section */
+    .about-section {
+      background: var(--white);
+      padding: 60px 5%;
+      margin-top: 50px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about-box {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .mission-vision-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .mv-card {
+      background: var(--light-bg);
+      padding: 20px;
+      border-radius: 8px;
+      border-left: 4px solid var(--bright-red);
+    }
+
+    /* CBT Portal Section */
+    .cbt-section {
+      background: var(--dark-navy);
+      color: var(--white);
+      padding: 60px 5%;
+      margin-top: 50px;
+    }
+
+    .cbt-box {
+      background: var(--white);
+      color: #333;
+      max-width: 700px;
+      margin: 0 auto;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .cbt-option {
+      margin: 10px 0;
+      padding: 10px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .cbt-option:hover {
+      background: var(--light-bg);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--primary-blue);
+      color: var(--white);
+      padding: 40px 5% 20px;
+      margin-top: 50px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+
+    .footer-col h4 {
+      color: var(--gold-yellow);
+      margin-bottom: 15px;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 20px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="info">
+      <span><i class="fa-solid fa-location-dot"></i> KM 1 Moshra Garden, Okeho, Kajola L.G.A., Oyo State</span>
+      <span><i class="fa-solid fa-envelope"></i> impressivegroupofschools@gmail.com</span>
+    </div>
+    <div>
+      <a href="tel:09126138931"><i class="fa-solid fa-phone"></i> 09126138931</a> | 
+      <a href="tel:07085609609">07085609609</a>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="logo-container">
+        <div class="logo-badge">IGS</div>
+        <div class="logo-text">
+          <h1>IMPRESSIVE GROUP OF SCHOOLS</h1>
+          <p>KNOWLEDGE, CARE, CHARACTER & EXCELLENCE</p>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#cbt">CBT Portal</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#apply" class="btn-apply">Enroll Now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="badge-hero"><i class="fa-solid fa-graduation-cap"></i> Admission Open for ND/HND & Conversion Programs</span>
+      <h2>Shape Your Future. <br><span style="color: var(--gold-yellow);">Serve With Purpose.</span></h2>
+      <p>Equipping students with essential health science knowledge, hands-on clinical skills, and strong moral values to make a real-world impact.</p>
+      <div class="hero-btns">
+        <a href="#apply" class="btn-primary">Apply Online</a>
+        <a href="#programs" class="btn-secondary">Explore Courses</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3 style="color: var(--gold-yellow); margin-bottom: 10px;">ENJOY UP TO 50% SCHOLARSHIP</h3>
+      <p>Gain professional licenses, internationally recognized degrees, and quality practical training.</p>
+      <hr style="margin: 15px 0; border-color: rgba(255,255,255,0.2);">
+      <p><strong>Motto:</strong> <em>We don't just teach, we transform lives.</em></p>
+    </div>
+  </section>
+
+  <!-- Programs Offered Section -->
+  <section id="programs">
+    <div class="section-title">
+      <h2>Academic & Healthcare Programs</h2>
+      <p>Duly accredited diploma, degree, and conversion courses designed for excellence.</p>
+    </div>
+
+    <div class="cards-container">
+      <!-- Course 1 -->
+      <div class="card">
+        <div class="card-body">
+          <i class="fa-solid fa-user-nurse fa-2x" style="color: var(--accent-blue); margin-bottom: 10px;"></i>
+          <h3>Nursing Science (BNSc)</h3>
+          <p>Earn an international degree in nursing in partnership with accredited universities across West Africa.</p>
+          <ul style="margin: 15px 0 0 20px; font-size: 0.9rem;">
+            <li>Patient Care & Clinical Practice</li>
+            <li>Health Assessment Training</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Course 2 -->
+      <div class="card">
+        <div class="card-body">
+          <i class="fa-solid fa-notes-medical fa-2x" style="color: var(--accent-blue); margin-bottom: 10px;"></i>
+          <h3>Community Health</h3>
+          <p>Promote wellness, prevent disease, and lead vital healthcare initiatives across communities.</p>
+          <ul style="margin: 15px 0 0 20px; font-size: 0.9rem;">
+            <li>Health Education</li>
+            <li>Disease Prevention & Outreach</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Course 3 -->
+      <div class="card">
+        <div class="card-body">
+          <i class="fa-solid fa-pills fa-2x" style="color: var(--accent-blue); margin-bottom: 10px;"></i>
+          <h3>Medical Store Professional Diploma</h3>
+          <p>2-Year Professional Diploma program with full license to practice within the healthcare system.</p>
+          <ul style="margin: 15px 0 0 20px; font-size: 0.9rem;">
+            <li>Drug Handling & Safety</li>
+            <li>Pharmacy Store Management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Eligibility Section -->
+  <section style="padding: 50px 5%; background: #EBF3FA; margin-top: 50px;">
+    <div class="section-title" style="margin-top:0;">
+      <h2>Eligibility Criteria & Admission Requirements</h2>
+    </div>
+    <div class="cards-container">
+      <div class="card" style="border-top-color: var(--bright-red);">
+        <div class="card-body">
+          <h3 style="color: var(--bright-red);">ND/HND Entry Requirements</h3>
+          <ul style="line-height: 1.8; margin-left: 20px;">
+            <li>Minimum of 5 O'Level credits (English, Mathematics, Biology, Chemistry, Physics) in not more than 2 sittings.</li>
+            <li>Candidates must be at least 16 years of age.</li>
+            <li>Good conduct and readiness for professional academic work.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card" style="border-top-color: var(--gold-yellow);">
+        <div class="card-body">
+          <h3 style="color: var(--dark-navy);">Degree Conversion Program</h3>
+          <ul style="line-height: 1.8; margin-left: 20px;">
+            <li>For Professional Diploma or HND graduates aiming for a Bachelor's Degree.</li>
+            <li>Requires recognized qualification in a relevant health field.</li>
+            <li>International Passport, Birth Certificate & State of Origin required.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="about-box">
+      <h2 style="color: var(--primary-blue); font-size: 2rem;">About Impressive Group of Schools</h2>
+      <p style="margin-top: 10px;">At Impressive Group of Schools, Okeho, we equip students with practical knowledge, clinical expertise, and ethical grounding. Our programs are designed in alignment with guidelines from the Federal Ministry of Education and relevant professional nursing and health councils.</p>
+      
+      <div class="mission-vision-grid">
+        <div class="mv-card">
+          <h4 style="color: var(--bright-red);"><i class="fa-solid fa-bullseye"></i> Our Mission</h4>
+          <p style="font-size: 0.9rem; margin-top: 5px;">To deliver high-standard medical and academic training that transforms learners into skilled, compassionate, and ethical leaders.</p>
+        </div>
+        <div class="mv-card">
+          <h4 style="color: var(--accent-blue);"><i class="fa-solid fa-eye"></i> Our Vision</h4>
+          <p style="font-size: 0.9rem; margin-top: 5px;">To be a world-class institution recognized globally for academic excellence, innovative practical learning, and community impact.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CBT Portal Section -->
+  <section class="cbt-section" id="cbt">
+    <div class="section-title" style="margin-top: 0;">
+      <h2 style="color: var(--white);">Student CBT Assessment Portal</h2>
+      <p style="color: #ccc;">Interactive Entrance & Continuous Assessment Computer-Based Test</p>
+    </div>
+
+    <div class="cbt-box">
+      <div id="cbt-quiz">
+        <h3 id="question-text" style="margin-bottom: 15px; color: var(--primary-blue);">Question 1: Which course focuses on drug handling, safety, and inventory management?</h3>
+        <div class="cbt-option" onclick="checkAnswer(this, false)">A. Community Health</div>
+        <div class="cbt-option" onclick="checkAnswer(this, true)">B. Medical Store Professional Diploma</div>
+        <div class="cbt-option" onclick="checkAnswer(this, false)">C. General Nursing</div>
+        <div class="cbt-option" onclick="checkAnswer(this, false)">D. Environmental Science</div>
+        <p id="cbt-feedback" style="margin-top: 15px; font-weight: bold;"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>IMPRESSIVE GROUP OF SCHOOLS</h4>
+        <p style="font-size: 0.9rem;">Providing quality education, hands-on training, character development, and clear pathways to successful careers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Contact</h4>
+        <p style="font-size: 0.9rem;"><i class="fa-solid fa-location-dot"></i> KM 1 Moshra Garden, Okeho, Kajola L.G.A., Oyo State</p>
+        <p style="font-size: 0.9rem;"><i class="fa-solid fa-envelope"></i> icohstechokeho@gmail.com</p>
+        <p style="font-size: 0.9rem;"><i class="fa-solid fa-phone"></i> +234 912 613 8931</p>
+        <p style="font-size: 0.9rem;"><i class="fa-solid fa-phone"></i> +234 708 560 9609</p>
+      </div>
+      <div class="footer-col">
+        <h4>Our Core Values</h4>
+        <p style="font-size: 0.9rem;">• Knowledge</p>
+        <p style="font-size: 0.9rem;">• Care</p>
+        <p style="font-size: 0.9rem;">• Character</p>
+        <p style="font-size: 0.9rem;">• Excellence</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Impressive Group of Schools. All Rights Reserved. Designed for World-Class Standards.</p>
+    </div>
+  </footer>
+
+  <!-- CBT JavaScript Logic -->
+  <script>
+    function checkAnswer(element, isCorrect) {
+      const feedback = document.getElementById('cbt-feedback');
+      if (isCorrect) {
+        feedback.textContent = "Correct Answer! Medical Store focuses on pharmacy practice & inventory management.";
+        feedback.style.color = "green";
+      } else {
+        feedback.textContent = "Incorrect. Please review the course details above and try again.";
+        feedback.style.color = "red";
+      }
+    }
+  </script>
+</body>
+</html>
